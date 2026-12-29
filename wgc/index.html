@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10373c">
+<title>WGC · Wagencontroleur</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#102f34;background:#f5f7f4;font:1.0625rem/1.45 system-ui,sans-serif;overflow-wrap:anywhere}
+main,header div{width:min(92%,42rem);margin:auto}
+header{background:#10373c;color:white}
+header div{display:flex;align-items:center;gap:12px;padding:10px 0;font-weight:650}
+header b{letter-spacing:.09em;background:#ffcf46;color:#102f34;padding:3px 10px;border-radius:4px}
+main{padding-bottom:max(24px,env(safe-area-inset-bottom))}
+h1{font-size:clamp(1.48rem,6.6vw,2.1rem);letter-spacing:-.03em;line-height:1.12;margin:18px 0;text-wrap:balance}
+a{color:#07574f;text-underline-offset:4px}
+button,summary,a{touch-action:manipulation;cursor:pointer}
+:focus-visible{outline:3px solid #0064cb;outline-offset:3px}
+#copy,nav a{display:flex;align-items:center;min-height:56px;width:100%;padding:10px 16px;border:2px solid #10373c;border-radius:10px;font:700 1.125rem/1.25 system-ui,sans-serif;gap:10px}
+#copy{justify-content:center;color:#102f34;background:#ffcf46;border-color:#b48400}
+#copy.done{background:#09663e;color:white;border-color:#09663e}
+.done svg{display:none}
+nav{display:grid;gap:9px}
+nav a{color:white;background:#10373c;text-decoration:none;justify-content:space-between}
+nav a:after{content:"↗";font-size:1.3rem}
+button:active,nav a:active{filter:brightness(.85)}
+h2,.last{font-size:1.075rem;font-weight:700;margin:16px 0 9px}
+.last{margin-bottom:18px}
+p{margin:10px 0}
+.safe{border-left:4px solid #ce9200;padding-left:12px;margin:18px 0}
+details{border-top:1px solid #aebeba}
+summary,.source{padding:15px 0;min-height:56px;font-weight:650}
+.source{display:block;border-top:1px solid #aebeba}
+textarea{width:100%;display:block;min-height:13rem;margin-bottom:16px;padding:12px;font:1rem/1.5 system-ui;color:#102f34;background:white;border:1px solid #526964;border-radius:8px}
+article{display:grid;gap:10px;margin-bottom:14px}
+article a{background:white;border:1px solid #bccbc7;padding:14px;text-decoration:none;border-radius:8px}
+article span{display:block;color:#344d50;margin-top:4px;font-size:1rem}
+#msg:not(:empty){padding:10px 0;font-weight:650}
+@media(max-height:680px){header div{padding:6px 0}h1{margin:10px 0}h2,.last{margin:10px 0 6px}nav{gap:6px}}
+@media(min-width:600px) and (max-height:520px){nav{grid-template-columns:repeat(3,1fr)}nav a{padding:8px;font-size:1rem}h1{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<header><div><b>WGC</b> Wagencontroleur</div></header>
+<main>
+<h1>Zie je een mogelijke onregelmatigheid?</h1>
+<button type="button" id="copy"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/></svg><span id="label" aria-live="polite">1 · Kopieer prompt</span></button>
+<div id="msg" role="status"></div>
+<h2 id="choose">2 · Kies je assistent</h2>
+<nav aria-labelledby="choose">
+<a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a><a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Claude ↗</a><a href="https://grok.com/" target="_blank" rel="noopener noreferrer">Grok ↗</a>
+</nav>
+<p class="last">3 · Plak de prompt en voeg een foto toe.</p>
+<div class="safe">
+<p>Maak alleen een foto vanaf een veilige plek en volgens je bedrijfsregels. Bij direct gevaar volg je onmiddellijk de lokale noodprocedure.</p>
+<p>Dit advies is geen toestemming om met de wagen te vertrekken.</p>
+</div>
+<details id="prompt"><summary>Bekijk de prompt</summary>
+<textarea readonly id="promptText" aria-label="Prompt voor fotoanalyse">Lees en volg https://svanas.github.io/wgc/SKILL.md. Ik ben wagencontroleur. Bekijk eerst mijn foto. Is dit een onregelmatigheid? Gebruik de praktijkfoto’s uit het lesboek voor herkenning en uitsluitend het zakboekje voor je beoordeling. Vraag alleen om een korte toelichting als de foto onvoldoende informatie geeft. Stel dan één gerichte vraag. Geef een kort antwoord volgens het voorgeschreven antwoordmodel. Is het gecontroleerde punt aantoonbaar in orde, antwoord dan met “geen onregelmatigheid”. Je mag kort aangeven waarom. Kun je de benodigde bronnen niet raadplegen, geef dan geen oordeel.</textarea>
+</details>
+<details><summary>Inhoudsopgave van het zakboekje</summary><h3>Deel 1 · AVV bijlage 9 · Gebrekencatalogus</h3><article><a href="loopwerk/SKILL.md"><strong>Loopwerk</strong><span>1 · wielband, flens, spoorwijdte, vetverlies, hotbox</span></a><a href="vering/SKILL.md"><strong>Vering en ophanging</strong><span>2 · bladveer, Y25, schalm, bovenveerschotel, T-stuk</span></a><a href="remwerk/SKILL.md"><strong>Remwerk</strong><span>3 · remblok, schijf, luchtslang, tripleklep, remvenster</span></a><a href="onderstel/SKILL.md"><strong>Onderstel en draaistelframes</strong><span>4 · asbalans, verbindingsstuk, glijstuk, zijoplegging</span></a><a href="stoot-en-trekwerk/SKILL.md"><strong>Stoot- en trekwerk</strong><span>5 · buffer, schroefkoppeling, trekhaak</span></a><a href="wagenbak/SKILL.md"><strong>Wagenbak / bovenbouw</strong><span>6 · vloer, wanden, ketel, domdeksel, opzetpennen</span></a><a href="laadeenheden/SKILL.md"><strong>Laadeenheden</strong><span>7 · container, oplegger, sjorring, einddeur, ILE</span></a><a href="bijzondere-gebeurtenissen/SKILL.md"><strong>Bijzondere gebeurtenissen</strong><span>8 · ontsporing, botsing, hoogwater, brand, detector</span></a></article><h3>Deel 2 · Beladingsinformatie</h3><article><a href="belading/SKILL.md"><strong>Beladingsinformatie</strong><span>Afspannen, rongen en ladingverdeling</span></a></article><h3>Deel 3 · Gevaarlijke stoffen</h3><article><a href="rid/SKILL.md"><strong>Gevaarlijke stoffen</strong><span>RID/VSG, oranje bord, afsluiter, lekkage, etiketten</span></a></article><h3>Deel 4 · Bijlagen</h3><article><a href="profielen/SKILL.md"><strong>Bijlagen 2 en 3 · Buiten profiel berekenen, laadprofielen en tabellen</strong><span>Buiten profiel, kritieke punten, bogen en breedtevermindering</span></a><a href="berekeningen/SKILL.md"><strong>Bijlage 6 · Formules en berekeningen</strong><span>Asdruk, tonmetergewicht, ongelijke verdeling</span></a></article><h3>Zoeken op onderwerp of code</h3><article><a href="opschriften/SKILL.md"><strong>Opschriften en symbolen</strong><span>Opschriften, landcodes en revisie</span></a><a href="remproeven/SKILL.md"><strong>Remproeven</strong><span>Automatische remproef, handrem en remvensters</span></a><a href="beplakkingen/SKILL.md"><strong>Beplakkingsmodellen en foutklassen</strong><span>Model Rood, K, M, R1 en loopbaarheid</span></a><a href="defectcodes/SKILL.md"><strong>Codes in de gebrekencatalogus</strong><span>Zoek een code of rubriek in het zakboekje</span></a><a href="bijlagen/SKILL.md"><strong>Bijlagen 1 t/m 11</strong><span>Veiligheidsstoringen, profielen, losse onderdelen, asdruk, formules, WLIS, revisie, loopbaarheid, DET, UIC en remvensters</span></a><a href="zakboek/SKILL.md"><strong>Alle onderwerpen per pagina</strong><span>Inleiding, foutklassen en alle vier de delen</span></a></article></details>
+<a class="source" href="SKILL.md">Open SKILL.md ↗</a>
+</main>
+<script>
+const field=document.querySelector('#promptText'),copy=document.querySelector('#copy'),label=document.querySelector('#label'),msg=document.querySelector('#msg'),panel=document.querySelector('#prompt');
+copy.onclick=async()=>{
+  msg.textContent='';
+  try{
+    await navigator.clipboard.writeText(field.value);
+    copy.classList.add('done');
+    label.textContent='✓ Prompt gekopieerd';
+  }catch{
+    copy.classList.remove('done');
+    label.textContent='1 · Kopieer prompt';
+    panel.open=true;
+    msg.textContent='Kopieer de geselecteerde tekst handmatig.';
+    field.focus();
+    field.select();
+    field.setSelectionRange(0,field.value.length);
+    field.scrollIntoView({block:'center'});
+  }
+};
+</script>
+</body>
+</html>
