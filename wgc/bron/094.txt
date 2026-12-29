@@ -1,0 +1,38 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 94 · Gevaarsetiketten, criteria en maatregelen
+
+[Pagina 94 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/094.webp)
+
+Gevaarsetiketten
+
+Criteria/Norm
+
+De gevaarsetiketten (minimaal 15 x 15cm) zijn aanwezig en aan beide zijden van de wagen gelijk en leesbaar. Voor containers, tankcontainers en wissellaadbakken geldt: aan 4 zijden gelijk en leesbaar.
+
+NB: Lege en ongereinigde ketelwagens, moeten geëtiketteerd worden als beladen. Bij lege en gereinigde ketelwagens mogen geen gevaarsetiketten en RID-kenmerken zijn aangebracht.
+
+Het is toegestaan dat de stofnaam zichtbaar blijft.
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+Bij het aantreffen in een trein- of rangeerdeel:
+
+- melden volgens de plaatselijke procedure.
+
+Bij het uithalen van de ketelwagen bij de afzender/verlader:
+
+- de wagen weigeren en contact opnemen met de afzender/verlader.
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [52 · Ketelwagens, uitrustingsdelen en afsluiters onder](https://svanas.github.io/wgc/bron/052.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [69 · Vul- en losinrichting van laadeenheid onder](https://svanas.github.io/wgc/bron/069.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [93 · Oranje kenmerking](https://svanas.github.io/wgc/bron/093.txt)
+- [95 · Ketelbeproevingstermijn](https://svanas.github.io/wgc/bron/095.txt)

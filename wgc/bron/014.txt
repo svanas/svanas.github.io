@@ -1,0 +1,33 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 14 · Wielflens, Qr en schuifmaat
+
+[Pagina 14 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/014.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 1. LOOPWERK 1.4 | | | | |
+| Wielflens 1.4 | 1.4.1 | Hoogte van wielflens (H) groter dan 36 mm. • Holten op het loopvlak. Wagens met LL-remblokken en een toegestane snelheid van meer dan 100 km/h. Wielflenshoogte S groter dan 32 mm. | Uitzetten | 4 |
+|  | 1.4.2 | Dikte “Sd” van de wielflens: - wiel Ø > 840 mm, Sd < 22 mm - w iel Ø 760 mm ≤ d ≤ 840 mm Sd < 25 mm - wiel Ø < 760 mm, Sd < 27,5 mm - wiel Ø > 330 mm bij wagens met LL of K remblokken, Sd > 33 mm • Versleten wielflens. | Uitzetten | 5 |
+|  | 1.4.3 | Slijtage / sleet van het aanloopvlak: - qR ≤ 6,5 mm. • Scherpe wielflens. | Uitzetten | 5 |
+|  | 1.4.4 | Kraal/braam of scherpe kant op het aanloopvlak op meer dan 2 mm (zie tekening H) Hoogte van de bovenkant. Zie tekening op p. 14. | Uitzetten | 5 |
+
+Wielflensschuifmaat
+
+wielflenskaliber
+
+Verklaring van de cijfers:
+
+1. wielflenshoogte
+2. Qr-maat
+3. Wielflensbreedte
+4. Magneet
+
+## Praktijkfoto’s voor herkenning
+
+[Wielen, wielbanden en assen](https://svanas.github.io/wgc/fotoanalyse/wielen.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [13 · Loopvlak, holten, scheuren en groeven](https://svanas.github.io/wgc/bron/013.txt)
+- [15 · Wielschijf en wielas](https://svanas.github.io/wgc/bron/015.txt)

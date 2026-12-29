@@ -1,0 +1,34 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 61 · Ladingverdeling, verpakking en samenbinding
+
+[Pagina 61 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/061.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 7. BELADING ALGEMEEN   7.1 | | | | |
+| Ladingen en internationale laadeenheden (ILE), Ladingsverdeling op de | 7.1.1 | Lading zichtbaar ontoelaatbaar verschoven: - gescheurde sjorring; - staat niet tussen de blokken; - uit het midden. | Uitzetten | 5 |
+| wagen 7.1 | 7.1.2 | Ongelijkmatige ladingsverdeling (3.3): Wagenbak niet horizontaal - bufferstand ongelijkmatig (3.5); - verenspel ongelijkmatig (3.5); | Uitzetten Naar Bijlage 9, punt 2 handelen | 5 |
+| Verpakking en vastzetinrichting 7.1.3 | 7.1.3 | Pakken, bundels, balen, stapels (1.5): - vallen uit elkaar; - niet correct samengebonden; - niet correct vastgezet/gebonden. | Uitzetten | 4 |
+|  | 7.1.4 | Samenbinding van smalle cilindervormige voorwerpen ontoereikend (1.5). | Uitzetten | 4 |
+| Toelaatbare grootste afme- | 7.1.5.1 | Laadprofiel overschreden (4.1). | Uitzetten | 5 |
+| tingen van de lading 7.1.5 | 7.1.5.2 | Laadprofieloverschrijding niet aangegeven (model U ontbreekt). | Uitzetten | 5 |
+|  | 7.1.6 | Vrij te houden ruimten niet in acht genomen (4.2): - lading steekt over de bufferbalk. | Uitzetten | 5 |
+| Toelaatbaar laadgewicht 7.1.7 | 7.1.7.1 | Overschreden (3.2) Zichtbaar kenmerk: - bufferstand ongelijkmatig - veerspeling is te gering | Uitzetten, naar Bijlage 9, punt 2 handelen | 5 |
+|  | 7.1.7.2 | Overschreden (3.2) Vaststelling door: - afwijkende vrachtbriefgegevens van beschreven laadvermogen; - Meetinrichtingen, diagnoseapparatuur. | Uitzetten, naar Bijlage 9, punt 2 handelen | 5 |
+
+
+## Praktijkfoto’s voor herkenning
+
+[Lading, overhang en profiel](https://svanas.github.io/wgc/fotoanalyse/lading.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [60 · Kingpen, draagbok, crashsysteem en elektrische onderdelen](https://svanas.github.io/wgc/bron/060.txt)
+- [62 · Schutwagen, dekkleden, ladingverlies en rongen](https://svanas.github.io/wgc/bron/062.txt)
+- [66 · Voertuigen, werktuigen, ILE en einddeuren](https://svanas.github.io/wgc/bron/066.txt)
+- [67 · Hoekbeslag, zijwand, dekzeil en frame](https://svanas.github.io/wgc/bron/067.txt)
+- [71 · Beladen van ILE](https://svanas.github.io/wgc/bron/071.txt)
+- [72 · Codificering, CSC en bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/072.txt)
+- [80 · Containervervoer](https://svanas.github.io/wgc/bron/080.txt)
+- [126 · RID-kenmerking per eenheid](https://svanas.github.io/wgc/bron/126.txt)

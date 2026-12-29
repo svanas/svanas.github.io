@@ -1,0 +1,62 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 153 · Onderzoek na bijzondere gebeurtenissen, vervolg
+
+[Pagina 153 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/153.webp)
+
+**9** Voldoet de spoormaat aan de volgende eisen: - max. 1426 mm; - min. 1410 mm bij een wieldoorsnede van > 840 mm; - min. 1415 mm bij een wieldoorsnede ≤ 840 mm.
+
+- Ja → 10
+- Nee → 15.2
+
+**10** Heeft de wagen duidelijk de zelfde draagveren?
+
+- Ja → 11
+- Nee → 15.2
+
+**11** Is de bufferhoogte binnen de toegestane tolerantie?
+
+Opmerking — Meten
+
+- Ja → 12
+- Nee → 15.2
+
+**12** Heeft de wagen een lading die tijdens de rit kan verdraaien, verschuiven of een andere beweging kan maken?
+
+- Ja → 13
+- Nee → 14
+
+**13** Zijn er voldoende herkenbare vergrendelingen voor het vastzetten van de lading aanwezig en werkzaam?
+
+- Ja → 14
+- Nee → 15.2
+
+**14** Is de wagen vrij van schade of gebreken die de veiligheid in gevaar kunnen brengen?
+
+- Ja → 15.1
+- Nee → 15.2
+
+**Nr. Resultaat loopbaarheidsonderzoek** — Maatregelen
+
+**15.1 De wagen mag met voorgeschreven snelheid, leeg en met afgesloten rem verzonden worden.** — Wagen beplakken met Model I en loopvaardig melden.
+
+**15.2 De wagen mag in de huidige toestand niet in een trein worden vervoerd.** — Geen Model I beplakken. Wagen met reden niet loopvaardig melden.
+
+## Praktijkfoto’s voor herkenning
+
+[Ontsporingsdetector en bijzondere gebeurtenissen](https://svanas.github.io/wgc/fotoanalyse/detector.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [41 · Revisie, voetnoot 9 en bakgeraamte](https://svanas.github.io/wgc/bron/041.txt)
+- [72 · Codificering, CSC en bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/072.txt)
+- [142 · Bijlage 8 · Overschreden revisiedatum](https://svanas.github.io/wgc/bron/142.txt)
+- [143 · Model I en loopbaarheidsverklaring](https://svanas.github.io/wgc/bron/143.txt)
+- [144 · Overschrijding belastingsgrens](https://svanas.github.io/wgc/bron/144.txt)
+- [145 · Overbelaste wagens en thermische overbelasting](https://svanas.github.io/wgc/bron/145.txt)
+- [146 · Ontsporingsdetector](https://svanas.github.io/wgc/bron/146.txt)
+- [147 · Bijlage 9 · Checklist model I](https://svanas.github.io/wgc/bron/147.txt)
+- [148 · Checklist model I, vervolg](https://svanas.github.io/wgc/bron/148.txt)
+- [149 · Checklist overbelading en geconcentreerde lasten](https://svanas.github.io/wgc/bron/149.txt)
+- [150 · Controle vering en loopwerk](https://svanas.github.io/wgc/bron/150.txt)
+- [151 · Resultaat loopbaarheidsonderzoek](https://svanas.github.io/wgc/bron/151.txt)
+- [152 · Onderzoek na bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/152.txt)
+- [154 · Checklist aangesproken DET](https://svanas.github.io/wgc/bron/154.txt)

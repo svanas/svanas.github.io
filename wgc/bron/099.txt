@@ -1,0 +1,39 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 99 · Reservoir en zadel
+
+[Pagina 99 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/099.webp)
+
+Bevestiging van het reservoir op het onderstel (zadel)
+
+Criteria/Norm
+
+De bevestiging tussen reservoir en onderstel is onbeschadigd (geen scheuren groter dan 1/4e van de doorsnede in het zadel, de stoel of de banden).
+
+De lasnaden die het reservoir met het onderstel verbinden vertonen geen scheuren.
+
+De bouten of nagels zijn aanwezig (minder dan 10% ontbreekt).
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+Bij het aantreffen in een trein- of rangeerdeel:
+
+- lege wagen beplakken met model K (blauw);
+- beladen wagen Uitzetten
+
+Bij het uithalen van de ketelwagen bij de afzender/verlader:
+
+- de wagen weigeren en contact opnemen met de afzender/verlader.
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [52 · Ketelwagens, uitrustingsdelen en afsluiters onder](https://svanas.github.io/wgc/bron/052.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [69 · Vul- en losinrichting van laadeenheid onder](https://svanas.github.io/wgc/bron/069.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [98 · Vloeistofketelwagens](https://svanas.github.io/wgc/bron/098.txt)
+- [100 · Laad- en losinrichting gasketelwagens](https://svanas.github.io/wgc/bron/100.txt)

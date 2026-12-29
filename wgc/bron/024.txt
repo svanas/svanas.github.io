@@ -1,0 +1,25 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 24 · Gietijzeren en kunststof remblokken
+
+[Pagina 24 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/024.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 3. REMWERK    3.2 | | | | |
+| Remblok 3.2 | 3.2.1 | Gietijzeren remblok: - ontbreekt; - gebroken of doorgescheurd (ook wanneer deze nog door het metalen binnenwerk bijeen wordt gehouden); - zodanig versleten dat de dikte “X” ter hoogte van de remblokhouder < 10 mm is. | Vervangen, indien niet mogelijk Model K + R1 + (rem afsluiten). | 3 |
+|  | 3.2.2 | Remblok (kunststofremblokken, composiet remvoeringen): - ontbreekt; - radiaal vanaf het wrijvingsvlak tot aan de blikrand gescheurd, behalve bij de reknaad. Wrijvingsmateriaal: - zichtbare uitbrokkelingen van het kunststof van meer dan ¼ van de zoollengte of metaalinsluitingen; - aan draagblad > 25 mm losgeraakt; - gescheurd over meer dan 25 mm - kleinste dikte “X” < 10 mm. Zie tekeningen op p. 24 voor toelaatbare en ontoelaatbare gevallen. | Vervangen, indien niet mogelijk Model K + R1 + (rem afsluiten). | 3 |
+
+
+## Praktijkfoto’s voor herkenning
+
+[Wielen, wielbanden en assen](https://svanas.github.io/wgc/fotoanalyse/wielen.txt) · [Remblok, handrem, remvensters en lastafremming](https://svanas.github.io/wgc/fotoanalyse/remmen.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [23 · Mechanisch remwerk](https://svanas.github.io/wgc/bron/023.txt)
+- [25 · Remblok en wielband](https://svanas.github.io/wgc/bron/025.txt)
+- [26 · Schijfrem en remvoeringen](https://svanas.github.io/wgc/bron/026.txt)
+- [27 · Pneumatisch remwerk en remkoppeling](https://svanas.github.io/wgc/bron/027.txt)
+- [28 · Vonkenschot, handrem en automatische remproef](https://svanas.github.io/wgc/bron/028.txt)
+- [156 · Bijlage 11 · Remvensters en slijtage-indicatoren](https://svanas.github.io/wgc/bron/156.txt)

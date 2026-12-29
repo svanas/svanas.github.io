@@ -1,0 +1,31 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 33 · Zijoplegging, wrijvingsvlakken en bufferhoogte
+
+[Pagina 33 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/033.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 4. ONDERSTEL / DRAAISTELFRAME / -RAAM  4.8 | | | | |
+| Zijoplegging 4.8 | 4.8.1.1 | Glijstuk gebroken: - zonder ontbrekende gedeelte; | Model K | 4 |
+|  | 4.8.1.2 | - met ontbrekende gedeelte; | Uitzetten | 5 |
+|  | 4.8.2 | Glijstukveer gebroken | Uitzetten | 4 |
+|  | 4.8.3 | Glijstukbevestiging is onvolledig of deels los van het draagstuk (D-bouten) | Model K | 3 |
+|  | | | | |
+| 4. ONDERSTEL / DRAAISTELFRAME / -RAAM  4.9 | | | | |
+| Wrijvingsvlakken 4.9 | 4.9.1. | Wrijvingsvlakken van de demping gesmeerd. | Uitzetten | 4 |
+|  | | | | |
+| 5. STOOT- EN TREKWERK   5.1 | | | | |
+| Buffers 5.1 | 5.1.1 | Verschillende soorten buffers aan een wageneinde*. - Let op bufferbalk. 6) | Model K | 4 |
+| Bufferhoogte 5.1.2 | 5.1.2 | Buiten de tolerantie: - h < dan 940 mm (980 mm bij reizigersrijtuigen) - h > dan 1065 mm • Bufferhoogte van gekoppelde wagens verschilt aanmerkelijk. | Uitzetten | 5 |
+
+6) Twee buffers met hetzelfde veersysteem, dezelfde indrukcapaciteit en schijfgrootte, dezelfde slag en hetzelfde type behuizing moeten aan elke zijden van de bufferbalk worden gemonteerd. Buffers die alleen verschillen door het materiaal van de bufferschijf of door een inzet op de bufferschijf worden als dezelfde beschouwd. De totale lengte van beide buffers aan beide uiteinden van het voertuig moet dezelfde zijn.
+
+## Praktijkfoto’s voor herkenning
+
+[Draaistel, asbalans en vering](https://svanas.github.io/wgc/fotoanalyse/draaistel.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [32 · Draaistel, aardverbinding en draaistelframe](https://svanas.github.io/wgc/bron/032.txt)
+- [34 · Bufferschijf en inzetstuk](https://svanas.github.io/wgc/bron/034.txt)

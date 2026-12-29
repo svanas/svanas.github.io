@@ -1,0 +1,32 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 26 · Schijfrem en remvoeringen
+
+[Pagina 26 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/026.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 3. REMWERK    3.2 | | | | |
+| Schijfrem 3.2.4 (vereist bijzonder | 3.2.4.1 | Groef van de remschijf is niet volledig zichtbaar (max. slijtage). | Model K + R1 (Rem afsluiten). | 3 |
+| onderzoek) | 3.2.4.2 | Bevestiging van de remschijf op het huis defect. | Uitzetten | 5 |
+|  | 3.2.4.3 | Remschijf: onaanvaardbare scheuren > I/2 volgens onderstaande tekening Koelribben Koelstaven Scheur > L 2 Niet toegelaten | Model K + R1 (Rem afsluiten). | 3 |
+|  | 3.2.4.4 | Doorlopende scheur in remschijf. | Uitzetten | 5 |
+|  | 3.2.4.5 | Koelstaven ontbreken, gebarsten - meer dan 2 naast elkaar - meer dan 6 in totaal | Model K + R1 (Rem afsluiten). | 3 |
+|  | 3.2.4.6 | Koelribben gebarsten - meer dan 4, met minder dan 3 onbeschadigde koelkanalen tussen koelribben met scheur | Model K + R1 (Rem afsluiten). | 3 |
+|  | 3.2.5 | Remonderdelen: - ontbreken; - gebroken. | Model K + R1 (Rem afsluiten). | 3 |
+|  | 3.2.6 | Remvenster is defect of stemt niet overeen met de stand van de rem. Remvenster wijst verschillend aan naar aanleiding van de stand van de rem (remvenster van de handrem niet meegenomen). | Model K + R1 (Rem afsluiten). | 4 |
+
+Zie ook bijlage 11 "Remvensters en indicatoren bij wagens met schijfremmen"
+
+## Praktijkfoto’s voor herkenning
+
+[Remblok, handrem, remvensters en lastafremming](https://svanas.github.io/wgc/fotoanalyse/remmen.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [23 · Mechanisch remwerk](https://svanas.github.io/wgc/bron/023.txt)
+- [24 · Gietijzeren en kunststof remblokken](https://svanas.github.io/wgc/bron/024.txt)
+- [25 · Remblok en wielband](https://svanas.github.io/wgc/bron/025.txt)
+- [27 · Pneumatisch remwerk en remkoppeling](https://svanas.github.io/wgc/bron/027.txt)
+- [28 · Vonkenschot, handrem en automatische remproef](https://svanas.github.io/wgc/bron/028.txt)
+- [156 · Bijlage 11 · Remvensters en slijtage-indicatoren](https://svanas.github.io/wgc/bron/156.txt)

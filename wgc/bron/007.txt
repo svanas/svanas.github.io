@@ -1,0 +1,16 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 7 · Voorbeelden van foutklassen en beplakking
+
+[Pagina 7 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/007.webp)
+
+Voorbeelden van foutklasse
+
+Foutklasse 3. Gebreken in de foutklasse 3 zijn over het algemeen gebreken die door middel van model M of K (of i.c.m. R1) kunnen worden afgedaan. Veelal is het niet meer toegestaan de wagen te beladen. In sommige gevallen worden beladen wagens met een vervoersregeling verstuurd.
+
+Foutklasse 4. Gebreken met foutklasse 4 zijn over het algemeen gebreken die worden uitgezet met model Rood. In sommige gevallen mag de wagen met een vervoersregeling en/of onder technische begeleiding en een noodherstelling nog vervoerd worden naar een herstelpunt. Lege wagens kunnen soms nog rijden met model K nadat ze zijn geïnspecteerd door een deskundige van de spoorwegonderneming.
+
+Foutklasse 5. Gebreken met foutklasse 5 leveren een acuut gevaar op voor de inzetbaarheid. Wagen wordt uitgezet (model Rood) en dient soms ter plaatse te worden hersteld. Soms kan de wagen met een noodherstelling naar een herstelspoor rijden. Dit onder de verantwoordelijkheid van de spoorwegonderneming
+
+## Samenhang en aangrenzende pagina’s
+
+- [6 · Definitie foutklasse](https://svanas.github.io/wgc/bron/006.txt)
+- [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)

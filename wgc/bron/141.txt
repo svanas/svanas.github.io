@@ -1,0 +1,20 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 141 · Bijlage 7 · WLIS
+
+[Pagina 141 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/141.webp)
+
+Bijlage 7 WLIS
+
+Inleiding
+
+Spoorgoederenvervoerders zijn wettelijk verplicht om informatie over gevaarlijke stoffen op het spoor te delen. Voor de registratie daarvan wordt het systeem WLIS gebruikt dat door ProRail wordt beheerd. WLIS bevat informatie over de ladingen van wagons met gevaarlijke stoffen op spooremplacementen.
+
+Daarnaast wordt het systeem ook gebruikt voor de registratie van nietgevaarlijke stoffen, hoewel de vervoerders hiertoe niet zijn verplicht.
+
+WLIS biedt de mogelijkheid om de positie en de lading van elke goederenwagen te registreren op emplacementen, met inbegrip van de met die emplacementen verbonden stamlijnen en spooraansluitingen, die onderdeel zijn van de Hoofdspoorweginfrastructuur.
+
+De gegevenslevering met betrekking tot gevaarlijke stoffen door de vervoerder aan de beheerder is wettelijk verplicht. ProRail deelt deze informatie met hulpdiensten ten tijde van een incident.
+
+## Samenhang en aangrenzende pagina’s
+
+- [140 · Bijlage 6 · Formules en berekeningen](https://svanas.github.io/wgc/bron/140.txt)
+- [142 · Bijlage 8 · Overschreden revisiedatum](https://svanas.github.io/wgc/bron/142.txt)

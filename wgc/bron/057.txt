@@ -1,0 +1,25 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 57 · Autotransportwagens en wielkeggen
+
+[Pagina 57 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/057.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 6. WAGENS MET SPECIALE INRICHTINGEN 6.6 | | | | |
+| Autotransportwagens 6.6.5 | 6.6.5.1 | Hef- en neerlaatinrichtingen, rijbruggen, rijplaten beschadigd. | Model K | 4 |
+|  | 6.6.5.2 | Wielkeg en rail, greep van handzwengel beschadigd | Model M | 3 |
+|  | 6.6.5.3 | Kopschotten/kleppen, rijplaten, zover vereist, niet opgeklapt en gezekerd. | Verhelpen, indien niet mogelijk, Uitzetten | 4 |
+|  | 6.6.5.4 | Bovendek, detectievoorziening niet ingeklapt. | Beveiligen | 4 |
+|  | 6.6.5.5 | Bovendek niet beveiligd | Beveiligen, indien niet mogelijk, Uitzetten | 5 |
+|  | 6.6.5.6 | Bovendek ligt niet op de oplegnokken (hangt in de kabels) | Verhelpen, indien niet mogelijk, Uitzetten | 5 |
+|  | 6.6.5.7 | Bovendek is beladen en niet binnen profiel | Uitzetten | 5 |
+|  | 6.6.5.8 | Rijbrug van middendraaistel kan niet vrij bewegen bij beladen wagen • Afstand wiel van de voertuigen tot rijbrug ≤ 100 mm • Ondersteuning en vergrendeling van de rijplaten van middendraaistel mechanisch beschadigd • Vervormt, gebroken, barst, ontbrekende delen | Verhelpen, indien niet mogelijk, uitzetten | 5 |
+|  | 6.6.5.9 | - Lege wagen | Model K | 4 |
+|  | 6.6.5.10 | - Beladen wagen | Uitzetten | 5 |
+
+
+## Samenhang en aangrenzende pagina’s
+
+- [56 · Afzetcontainertransportsysteem](https://svanas.github.io/wgc/bron/056.txt)
+- [58 · Zelflossers en neerbindvoorzieningen](https://svanas.github.io/wgc/bron/058.txt)

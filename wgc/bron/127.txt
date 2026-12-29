@@ -1,0 +1,10 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 127 · Bijlagen
+
+[Pagina 127 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/127.webp)
+
+4. Bijlagen
+
+## Samenhang en aangrenzende pagina’s
+
+- [126 · RID-kenmerking per eenheid](https://svanas.github.io/wgc/bron/126.txt)
+- [128 · Bijlage 1 · Stroomschema veiligheidsstoringen](https://svanas.github.io/wgc/bron/128.txt)

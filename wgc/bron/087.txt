@@ -1,0 +1,26 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 87 · Beperkte hoeveelheden
+
+[Pagina 87 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/087.webp)
+
+Beperkte hoeveelheden (Limited- of accepted Quantities)
+
+Het vervoer van gevaarlijke stoffen in kleine hoeveelheden valt onder het LQ-regime (Limited Quantities).
+
+Niet iedere verfbus of doos spuitbussen levert immers een groot gevaar op bij transport.
+
+Het wel- of niet vallen onder het regime is terug te vinden in het RID Tabel-A, kolom 7a.
+
+Het etiket is een vierkant en staat op een punt. Het bovenste en onderste gedeelte, alsmede de omringende rand, moeten zwart zijn. Het middelste gedeelte moet wit zijn of een contrasterende achtergrond hebben. De minimale afmeting moet 100x100 mm zijn (collie).
+
+Spoorvoertuigen die gevaarlijke stoffen vervoeren in gelimiteerde hoeveelheden, moeten zijn voorzien van twee grote etiketten (250x250mm) aan beide lange zijde.
+
+Bij grote containers die gevaarlijke stoffen in gelimiteerde hoeveelheden vervoeren, moeten de etiketten (250x250 mm) aan alle vier de zijden aanwezig zijn.
+
+Van de etiketten kan worden afgezien wanneer de totale bruto massa van de vervoerde collie, die gevaarlijke stoffen omvatten, verpakt in gelimiteerde hoeveelheden, 8 ton per wagen of container niet overschrijdt.
+
+Etiketten LQ voorzien van een Y gelden voor de luchtvaart.
+
+## Samenhang en aangrenzende pagina’s
+
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [88 · Oranje identificatieborden, GEVI en UN](https://svanas.github.io/wgc/bron/088.txt)

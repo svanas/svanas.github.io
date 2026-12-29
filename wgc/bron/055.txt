@@ -1,0 +1,22 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 55 · Huifwagens en vervoer van wegvoertuigen
+
+[Pagina 55 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/055.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 6. WAGENS MET SPECIALE INRICHTINGEN  6.6 | | | | |
+| Huifwagens bijvoorbeeld Shimms 6.6.2 | 6.6.2.1 | Huif niet vergrendeld. | Vergrendelen; indien niet mogelijk, vastzetten + Model K. Anders: uitzetten | 5 |
+|  | 6.6.2.2 | Buitenste huif uit de geleiding. | Uitzetten | 5 |
+| Platte wagen met draaistellen voor het vervoer van wegvoertuigen 6.6.3 | 6.6.3.1 | Beweegbaar kopschot beschadigd. | Model K | 4 |
+|  | 6.6.3.2 | Beweegbare kopschotten niet aan beide zijden vergrendeld | Vergrendelen. Indien niet mogelijk, uitzetten | 5 |
+|  | 6.6.3.3 | Draagbokvergrendeling, sjorkettingen of ogen van sjorkettingen niet bruikbaar. | Herstellen. Indien niet mogelijk, uitzetten | 4 |
+|  | 6.6.3.4 | Wielkeg beschadigd. | Model M | 3 |
+| ACTS draagwagens met draaiframe 6.6.4 | 6.6.4.1 | Draaiframe beschadigd. | Model K | 4 |
+
+
+## Samenhang en aangrenzende pagina’s
+
+- [54 · Dekzeilen en spankabel](https://svanas.github.io/wgc/bron/054.txt)
+- [56 · Afzetcontainertransportsysteem](https://svanas.github.io/wgc/bron/056.txt)

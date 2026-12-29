@@ -1,0 +1,50 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 75 · Verdelen van de lading
+
+[Pagina 75 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/075.webp)
+
+Verdelen lading
+
+Een lading moet zo over de laadvloer worden verdeeld, dat alle assen/wielen zo gelijk mogelijk worden belast. Dit om te voorkomen dat er te grote verschillen in wiel- of asdrukken ontstaan.
+
+Asdrukverhouding
+
+Mocht het niet mogelijk zijn om gelijkmatig te laden, gelden de onderstaande afwijkingen:
+
+Bij een niet gelijke verdeling van de lading over de wagenvloer geldt dat de verhouding niet groter is dan 1.25 : 1 tussen de beide wielen.
+
+Bij wagens op vaste assen geldt dat de verhouding niet groter is dan: 2 : 1.
+
+Bij wagens op draaistellen geldt dat de verhouding niet groter is dan: 3 : 1.
+
+* voor het berekenen van de asdrukverhouding en de betekenis van de symbolen zie bijlage 6.
+
+Toelaatbare belading
+
+Grootst toelaatbare afmetingen van de lading
+
+Een lading mag het geldende laadprofiel van de te doorlopen route niet overschrijden. Om een lading te controleren of deze buiten profiel is, moet er op vlak en recht spoor worden gemeten, vanaf bovenkant spoor (BS).
+
+In bijlage 2 en 3 vindt u informatie over het buiten profiel berekenen en de laadprofielen met bijbehorende tabellen.
+
+Let op!
+
+Bij gebruik van schutwagens of belading over meer dan 1 wagen is het toegestaan dat de lading over de bufferbalk steekt, indien de wagens op de vrachtbrief vermeld staan.
+
+Schutwagens worden altijd strak gekoppeld.
+
+Algemene eisen van vastzetten
+
+Een lading moet zodanig zijn vastgezet of in de wagen worden geplaatst dat:
+
+- deuren zonder gevaar geopend kunnen worden;
+- wanden, schotten, deuren en daken niet beschadigd kunnen worden;
+- beweegbare delen bediend kunnen worden.
+
+## Praktijkfoto’s voor herkenning
+
+[Lading, overhang en profiel](https://svanas.github.io/wgc/fotoanalyse/lading.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [74 · Ladingdefinities](https://svanas.github.io/wgc/bron/074.txt)
+- [76 · Rongen](https://svanas.github.io/wgc/bron/076.txt)

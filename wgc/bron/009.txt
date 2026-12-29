@@ -1,0 +1,18 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 9 · AVV bijlage 9
+
+[Pagina 9 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/009.webp)
+
+1. AVV bijlage 9
+1. Loopwerk
+2. Vering & ophanging
+3. Remwerk
+4. Onderstel en draaistelframes
+5. Stoot- en trekwerk
+6. Wagenbak
+7. Laadeenheden
+8. Bijzondere bepalingen
+
+## Samenhang en aangrenzende pagina’s
+
+- [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+- [10 · Gebandageerd wiel, wielband en sprengring](https://svanas.github.io/wgc/bron/010.txt)

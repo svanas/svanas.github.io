@@ -1,0 +1,33 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 63 · Vastzetten, afspannen, neerbinden en ladingsresten
+
+[Pagina 63 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/063.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 7. BEVEILIGINGSMIDDELEN  VOOR LADING  7.2 | | | | |
+| Beveiligingsmiddelen die met spijkers worden bevestigd 7.2.4 | 7.2.4 | Indien (5.4.3): - ontoereikend; - onwerkzaam; - foutief aan de wagenvloer bevestigd. | Uitzetten | 5 |
+| Beveiligingsmiddelen voor | 7.2.5.1 | - uit ongeschikt of niet toegelaten materiaal; | Uitzetten | 5 |
+| het afspannen en neerbinden (5.4.4, 5.5.4) 7.2.5 | 7.2.5.2 | - niet correct en voldoende bevestigd; | Verhelpen. Indien niet mogelijk Uitzetten | 5 |
+|  | 7.2.5.3 | - losgekomen. | Verhelpen. Indien niet mogelijk uitzetten | 4 |
+| Onder- en tussenleggers, schoren, zadelvormige stellages, bindmiddelen 7.2.6 | 7.2.6.1 | Indien ongeschikt (5.5.5, 5.6.2, 5.8.1): - beschadigd, foutieve keuze, ontoereikend, foutief samengesteld, los. | Uitzetten | 5 |
+|  | 7.2.6.2 | Hulpmiddelen of bindmiddelen niet verwijderd | Verwijderen | 3 |
+| Ladingsresten 7.2.7 | 7.2.7 | Gevaarlijke losse ladingsresten niet verwijderd | Verwijderen. Indien niet mogelijk dan uitzetten | 5 |
+
+
+## Praktijkfoto’s voor herkenning
+
+[Containers, hoekbeslag en opzetpennen](https://svanas.github.io/wgc/fotoanalyse/containers.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [61 · Ladingverdeling, verpakking en samenbinding](https://svanas.github.io/wgc/bron/061.txt)
+- [62 · Schutwagen, dekkleden, ladingverlies en rongen](https://svanas.github.io/wgc/bron/062.txt)
+- [64 · Laadmethoden, stapelen en geconcentreerde lading](https://svanas.github.io/wgc/bron/064.txt)
+- [66 · Voertuigen, werktuigen, ILE en einddeuren](https://svanas.github.io/wgc/bron/066.txt)
+- [67 · Hoekbeslag, zijwand, dekzeil en frame](https://svanas.github.io/wgc/bron/067.txt)
+- [71 · Beladen van ILE](https://svanas.github.io/wgc/bron/071.txt)
+- [72 · Codificering, CSC en bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/072.txt)
+- [80 · Containervervoer](https://svanas.github.io/wgc/bron/080.txt)
+- [126 · RID-kenmerking per eenheid](https://svanas.github.io/wgc/bron/126.txt)

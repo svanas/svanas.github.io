@@ -1,0 +1,33 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 36 · Bufferhuis, bufferveer en crashelementen
+
+[Pagina 36 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/036.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 5. STOOT- EN TREKWERK   5.4 | | | | |
+| Bufferhuis 5.4 | 5.4.1 | Bufferhuis ontbreekt of is gebroken. | Uitzetten | 5 |
+|  | 5.4.2 | Scheur in overgang naar buffervoet. | Uitzetten | 5 |
+|  | 5.4.3 | Werking komt in gevaar |  |  |
+|  | 5.4.3.1 | Langsscheur in het bufferhuis die de plunjer niet meer leidt. | Uitzetten | 5 |
+|  | 5.4.3.2 | Meer dan 2 groeven verdeeld over de omtrek elk met > 2 mm diepte, scherp kantig en een lengte > 60 mm | Uitzetten | 5 |
+|  | 5.4.4.1 | Bevestiging van de buffer: - 2 of meerdere losse bouten * Speling tussen achterplaat en bufferbalk. | Vastzetten + Model M. Indien niet mogelijk uitzetten | 5 |
+|  | 5.4.4.2 | - een ontbrekende bout; | Herstellen + Model M. Indien niet mogelijk uitzetten | 3 |
+|  | 5.4.4.3 | - een losse bout; | Vastzetten + Model M Indien niet mogelijk Model K | 3 |
+|  | | | | |
+| 5. STOOT- EN TREKWERK   5.5 | | | | |
+| Bufferveer en Crashelementen 5.5 | 5.5.1 | Buffers kunnen met de hand worden ingedrukt: - één buffer meer dan 15 mm; - beide buffers aan één kopeinde. | Uitzetten | 4 |
+|  | 5.5.2 | Anti-crash component is aangesproken: • bufferlengte is zichtbaar korter; • gele merkpijl gedeeltelijk of geheel onzichtbaar 7); • plunjer vernietigd of vervormd 7); • het merkteken ontbreekt of is vervormd. | Uitzetten | 5 |
+|  | 5.5.3 | Anti-crash waarschuwingsvoorziening is afwezig of onvolledig. | Uitzetten | 4 |
+
+7) afhankelijk van het buffertype
+
+## Praktijkfoto’s voor herkenning
+
+[Buffers en koppeling](https://svanas.github.io/wgc/fotoanalyse/buffers.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [35 · Bufferplunjer](https://svanas.github.io/wgc/bron/035.txt)
+- [37 · Schroefkoppeling en trekhaak](https://svanas.github.io/wgc/bron/037.txt)

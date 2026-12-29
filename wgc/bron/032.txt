@@ -1,0 +1,32 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 32 · Draaistel, aardverbinding en draaistelframe
+
+[Pagina 32 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/032.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 4. ONDERSTEL / DRAAISTELFRAME / -RAAM  4.6 | | | | |
+| Verbinding draaistel – onderstel 4.6 | 4.6.1.1 | Verbinding onderstel – draaistel beschadigd: - verbindings- en bevestigingsdelen gebroken, ontbreken of buiten werking; - draaistel verschoven. | Uitzetten | 5 |
+|  | 4.6.1.2 | Onderdeel van de spilbout ontbreekt, is ondoeltreffend of mist de borging. | Uitzetten | 4 |
+| Aardverbindingen 4.6.2 | 4.6.2.1 | Een of meer aardverbindingen onbruikbaar (ontbreekt, beschadigd of los). • bevestigingspunten geven aan dat aardverbinding aanwezig moet zijn. | Model K | 3 |
+|  | 4.6.2.2 | Alle aardverbindingen zijn niet bruikbaar. • bevestigingspunten geven aan dat aardverbinding aanwezig moet zijn. | Herstellen, indien niet mogelijk, uitzetten | 3 |
+|  | | | | |
+|  | | | | |
+| 4. ONDERSTEL / DRAAISTELFRAME / -RAAM  4.7 | | | | |
+| Draaistelframe draaistelraam | 4.7.1 | Draaistelframe/draaistelraam gescheurd of zichtbaar vervormd. | Uitzetten | 4 |
+| 4.7 | 4.7.2 | Onderdeel afgebroken | Uitzetten | 5 |
+|  | 4.7.3.1 | Verbinding aan draaistelframe: - 1 bout ontbreekt / gebroken in de zone van een wielsstel; | Vervangen, indien niet mogelijk, Model K + R1 (Rem afsluiten) | 3 |
+|  | 4.7.3.2 | - 2 bouten ontbreken / gebroken in de buurt van een wielsstel; | Uitzetten | 5 |
+
+
+## Praktijkfoto’s voor herkenning
+
+[Draaistel, asbalans en vering](https://svanas.github.io/wgc/fotoanalyse/draaistel.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [17 · Aspot, vetverlies en hotbox](https://svanas.github.io/wgc/bron/017.txt)
+- [31 · Leischeen, slijtplaat en draagveerhand](https://svanas.github.io/wgc/bron/031.txt)
+- [33 · Zijoplegging, wrijvingsvlakken en bufferhoogte](https://svanas.github.io/wgc/bron/033.txt)
+- [117 · Aardverbinding tussen onderstel en draaistel](https://svanas.github.io/wgc/bron/117.txt)

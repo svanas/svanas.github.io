@@ -1,0 +1,38 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 115 · Borging van afsluiters
+
+[Pagina 115 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/115.webp)
+
+Borging afsluiter
+
+Criteria/Norm
+
+Alle afsluiters dienen ter voorkoming van ontijdige opening geborgd te worden.
+
+Dat dient plaats te vinden door middel van bijvoorbeeld borgpennen of andere systemen die door de fabrikant zijn aangegeven. In voorkomende gevallen mag ook gebruik worden gemaakt van kwalitatief deugdelijke zegels (of tie-wraps).
+
+Let op! Een ‘zegel’ voor zekerstelling dat een afsluiter niet open is geweest na belading is van onvoldoende kwaliteit om als borging beschouwd te worden.
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+Bij aantreffen in een trein-of rangeerdeel:
+
+- Borgpen aanbrengen of borgen d.m.v. deugdelijke tie-wrap.
+
+Bij het uithalen van de ketelwagen bij de afzender/verlader:
+
+- de wagen weigeren en contact opnemen met de afzender/verlader.
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [52 · Ketelwagens, uitrustingsdelen en afsluiters onder](https://svanas.github.io/wgc/bron/052.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [69 · Vul- en losinrichting van laadeenheid onder](https://svanas.github.io/wgc/bron/069.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [114 · GESTRA hydraulisch](https://svanas.github.io/wgc/bron/114.txt)
+- [116 · Dry-break](https://svanas.github.io/wgc/bron/116.txt)

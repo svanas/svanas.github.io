@@ -1,0 +1,16 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 128 · Bijlage 1 · Stroomschema veiligheidsstoringen
+
+[Pagina 128 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/128.webp)
+
+**Stroomschema veiligheidsstoringen**
+
+1. Functioneerde het materieel zoals verwacht mocht worden volgens de (bedienings)handleiding van een constructie of systeem? Ja → geen veiligheidsstoring volgens deze tak. Nee → vraag 3.
+2. Zijn componenten of onderdelen losgeraakt, weggeraakt, verkeerd gemonteerd, weglekkend of uitstromend? Nee → geen veiligheidsstoring volgens deze tak. Ja → vraag 3.
+3. Bestond of bestaat de kans dat het niet functioneren, losraken of verkeerd gemonteerd zijn gevaar opleverde of oplevert voor personen, materieel, omgeving of spoorwegveiligheid? Ja → wel veiligheidsstoring. Nee → geen veiligheidsstoring.
+
+De eerste twee vragen zijn afzonderlijke ingangen van het schema. Volg de pijlen in de afbeelding.
+
+## Samenhang en aangrenzende pagina’s
+
+- [127 · Bijlagen](https://svanas.github.io/wgc/bron/127.txt)
+- [129 · Bijlage 2 · Buiten profiel berekenen](https://svanas.github.io/wgc/bron/129.txt)

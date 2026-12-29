@@ -1,0 +1,24 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 8 · Opmerkingen over de foutcatalogus en uitzetten
+
+[Pagina 8 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/008.webp)
+
+Opmerkingen over de foutcatalogus
+
+Alle opgegeven afmetingen moeten alleen worden gemeten in geval van twijfel.
+
+De afzonderlijk uitgegeven beladingsrichtlijnen blijven onbeperkt geldig. Het gekwalificeerde personeel moet in het bijzonder letten op de gebreken die zijn opgenomen in de gebrekencatalogus (bijlage 1) onder punt 7. Om deze reden bevat kolom (3) van punt 7 tussen haakjes verwijzingen naar de relevante punten van deel 1 van de laadrichtlijnen. Het bevoegde personeel dient ook aandacht te besteden aan andere omstandigheden van de lading en het borgen van de lading die door visuele controle kunnen worden vastgesteld en die de bedrijfsveiligheid in gevaar brengen, en dient passende maatregelen te nemen.
+
+Om beschadigingen en defecten te identificeren, gebruikt het bevoegde personeel beplakkingsmodellen in overeenstemming met de modellen in bijlage 11 en, in correspondentie, de code in kolom (2) van bijlage 1 om technische defecten te identificeren.
+
+Deze bijlage (9) is geen volledige lijst van alle defecten. In het geval van defecten die niet in de catalogus zijn opgenomen, maar die de operationele veiligheid in gevaar kunnen brengen of de verkeersgeschiktheid kunnen aantasten, moet het bevoegd personeel beslissen welke maatregelen moeten worden genomen. De documentatie van deze defecten moet worden uitgevoerd met de code van het hogere niveau van het relevante onderdeel/ component/aspect en worden toegewezen aan ten minste het tweede classificatieniveau.
+
+"Uitzetten” betekent dat het verdere vervoer van de wagen wordt onderbroken indien er sprake is van een defect dat van invloed kan zijn op de operationele veiligheid/ inzetbaarheid.
+
+Na het “uitzetten” blijft de wagon bij de gebruiker (SO/Wagenhouder) die het defect heeft vastgesteld, terwijl dit defect wordt verholpen.
+
+Schade en defecten (afmetingen van lengte, diepte of breedte) die tijdens de werking worden gedetecteerd, worden gemeten in millimeter (mm). Waarden >0 en <1 mm worden gedetecteerd maar niet gemeten.
+
+## Samenhang en aangrenzende pagina’s
+
+- [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt)
+- [9 · AVV bijlage 9](https://svanas.github.io/wgc/bron/009.txt)

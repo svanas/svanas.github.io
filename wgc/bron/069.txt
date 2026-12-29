@@ -1,0 +1,37 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 69 · Vul- en losinrichting van laadeenheid onder
+
+[Pagina 69 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/069.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 7. BIJZONDERE/SPECIALE LAADEENHEDEN 7.6 | | | | |
+| Armaturen, vul- en losinrichtingen (onderzijde) | 7.6.4.1 | Ladingsverlies. | Verhelpen. Indien niet mogelijk, Uitzetten | 5 |
+| 7.6.4.1 | 7.6.4.2 | Ventiel of lospijp beschadigd. Afsluitkap moet dicht en afgesloten zijn en mag niet ontbreken. | Uitzetten | 4 |
+|  | 7.6.4.3 | - RID-Goederen 14) | Verhelpen. Indien niet mogelijk, uitzetten | 4 |
+|  | 7.6.4.4 | - Niet RID-Goederen | Verhelpen. Indien niet mogelijk, uitzetten | 3 |
+|  | 7.6.4.5 | Blindflens ontbreekt. | Uitzetten | 4 |
+|  | 7.6.4.6 | Bevestigingsbouten blindflens: - RID-Goederen 14) een of meer bevestigingsbouten ontbreken of los | Uitzetten | 4 |
+|  | 7.6.4.7 | - Niet RID-Goederen, een bevestigingsbout ontbreekt of los | Verhelpen. Indien niet mogelijk, uitzetten | 3 |
+|  | 7.6.4.8 | - Niet RID-Goederen, meerdere bevestigingsbouten ontbreken of los | Verhelpen. Indien niet mogelijk, uitzetten | 4 |
+|  | 7.6.4.9 | Standaanwijzer van het bodemventiel aan beide zijden niet gesloten: - beladen ILE zowel lege, ongereinigde ILE, RID-Goederen 15) | Bodemventiel sluiten. Indien niet mogelijk, uitzetten | 5 |
+|  | 7.6.4.10 | - lege ILE, niet RID-Goederen | Bodemventiel sluiten. Indien niet mogelijk, uitzetten | 3 |
+
+14 + 15) let op gevaarsetiketten.
+
+## Praktijkfoto’s voor herkenning
+
+[Lading, overhang en profiel](https://svanas.github.io/wgc/fotoanalyse/lading.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [52 · Ketelwagens, uitrustingsdelen en afsluiters onder](https://svanas.github.io/wgc/bron/052.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [95 · Ketelbeproevingstermijn](https://svanas.github.io/wgc/bron/095.txt)
+- [126 · RID-kenmerking per eenheid](https://svanas.github.io/wgc/bron/126.txt)

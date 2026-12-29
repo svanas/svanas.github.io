@@ -1,0 +1,55 @@
+# Wielen, wielbanden en assen
+
+[Fotoanalyse](https://svanas.github.io/wgc/fotoanalyse/SKILL.txt) · [Antwoordmodel](https://svanas.github.io/wgc/SKILL.txt)
+
+Gebruik de foto's uit het Lesboek Wagencontroleur alleen voor visuele herkenning. Beoordeel een gemeld gebrek uitsluitend volgens het Zakboekje Wagencontroleur & RID/VSG. De nummers bij de beelden verwijzen naar pagina’s, niet naar foutcodes. Een voorbeeld van een onderdeel zegt niets over de toelaatbaarheid ervan.
+
+Vergelijk het loopvlak met de wielschijf en de as. Kleur alleen bewijst geen oververhitting. Schat geen maat uit pixels.
+
+## Doorsnede van een wielband
+
+[Herkenningsbeeld · Lesboek p. 37](https://svanas.github.io/wgc/fotoanalyse/beelden/037-2.jpg)
+
+Zakboekje voor de beoordeling — [p. 10](https://svanas.github.io/wgc/bron/010.txt) · [p. 12](https://svanas.github.io/wgc/bron/012.txt)
+
+## Losse wielband in de werkplaats
+
+[Herkenningsbeeld · Lesboek p. 38](https://svanas.github.io/wgc/fotoanalyse/beelden/038-0.jpg)
+
+Zakboekje voor de beoordeling — [p. 10](https://svanas.github.io/wgc/bron/010.txt)
+
+## Meting aan de wielband bij een witte markering
+
+[Herkenningsbeeld · Lesboek p. 40](https://svanas.github.io/wgc/fotoanalyse/beelden/040-1.jpg)
+
+Zakboekje voor de beoordeling — [p. 10](https://svanas.github.io/wgc/bron/010.txt)
+
+## Oververhitting, afbladdering, verkleuring, opstroping en gesmolten remblok
+
+[Afwijking in het lesboek · Lesboek p. 41](https://svanas.github.io/wgc/fotoanalyse/beelden/041-1.jpg)
+
+Zakboekje voor de beoordeling — [p. 11](https://svanas.github.io/wgc/bron/011.txt) · [p. 12](https://svanas.github.io/wgc/bron/012.txt) · [p. 13](https://svanas.github.io/wgc/bron/013.txt) · [p. 24](https://svanas.github.io/wgc/bron/024.txt) · [p. 145](https://svanas.github.io/wgc/bron/145.txt)
+
+## Gemarkeerde plekken op het loopvlak
+
+[Herkenningsbeeld · Lesboek p. 41](https://svanas.github.io/wgc/fotoanalyse/beelden/041-2.jpg)
+
+Zakboekje voor de beoordeling — [p. 12](https://svanas.github.io/wgc/bron/012.txt) · [p. 13](https://svanas.github.io/wgc/bron/013.txt)
+
+## Detail van het wieloppervlak
+
+[Herkenningsbeeld · Lesboek p. 41](https://svanas.github.io/wgc/fotoanalyse/beelden/041-3.jpg)
+
+Zakboekje voor de beoordeling — [p. 12](https://svanas.github.io/wgc/bron/012.txt) · [p. 13](https://svanas.github.io/wgc/bron/013.txt)
+
+## Inslijting en roest op assen
+
+[Afwijking in het lesboek · Lesboek p. 43](https://svanas.github.io/wgc/fotoanalyse/beelden/043-0.jpg)
+
+Zakboekje voor de beoordeling — [p. 15](https://svanas.github.io/wgc/bron/015.txt)
+
+## Wiel op de spoorstaaf
+
+[Herkenningsbeeld · Lesboek p. 138](https://svanas.github.io/wgc/fotoanalyse/beelden/138-0.png)
+
+Zakboekje voor de beoordeling — [p. 12](https://svanas.github.io/wgc/bron/012.txt) · [p. 14](https://svanas.github.io/wgc/bron/014.txt)

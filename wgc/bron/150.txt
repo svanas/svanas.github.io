@@ -1,0 +1,74 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 150 · Controle vering en loopwerk
+
+[Pagina 150 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/150.webp)
+
+### Vering
+
+**3** Zijn de draagveren en de veerophanging vrij van schade, vervormingen en scheuren die het uitzetten vereist?
+
+Opmerking — Visuele controle
+
+- Ja → 4
+- Nee → 9.2
+
+### Remmen
+
+**4** Is het remsysteem zonder schade, vervormingen en scheuren, die het uitzetten vereist?
+
+Opmerking — Visuele controle
+
+- Ja → 5
+- Nee → 9.2
+
+### Stoot/trekwerk
+
+**5** Is het stoot- en trekwerk vrij van schade, vervormingen, scheuren die het uitzetten vereist? EN valt de bufferhoogte binnen de toegestane tolerantie?
+
+Opmerking — Visuele controle en nameting
+
+- Ja → 6
+- Nee → 9.2
+
+### Onderstel
+
+**6** Is het onderstel zonder schade, vervormingen en scheuren, die het uitzetten vereist?
+
+Opmerking — Visuele controle
+
+- Ja → 7
+- Nee → 9.2
+
+### Wagenbak
+
+**7** Is de wagenbak zonder schade, vervormingen en scheuren, die het uitzetten vereist?
+
+Opmerking — Visuele controle
+
+- Ja → 9.1
+- Nee → 9.2
+
+### Evt. andere schade
+
+**8** Is de wagen verdere vrij van veiligheidsrelevante schades of problemen?
+
+Opmerking — Visuele controle
+
+- Ja → 9.3
+- Nee → 9.2
+
+## Samenhang en aangrenzende pagina’s
+
+- [41 · Revisie, voetnoot 9 en bakgeraamte](https://svanas.github.io/wgc/bron/041.txt)
+- [72 · Codificering, CSC en bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/072.txt)
+- [142 · Bijlage 8 · Overschreden revisiedatum](https://svanas.github.io/wgc/bron/142.txt)
+- [143 · Model I en loopbaarheidsverklaring](https://svanas.github.io/wgc/bron/143.txt)
+- [144 · Overschrijding belastingsgrens](https://svanas.github.io/wgc/bron/144.txt)
+- [145 · Overbelaste wagens en thermische overbelasting](https://svanas.github.io/wgc/bron/145.txt)
+- [146 · Ontsporingsdetector](https://svanas.github.io/wgc/bron/146.txt)
+- [147 · Bijlage 9 · Checklist model I](https://svanas.github.io/wgc/bron/147.txt)
+- [148 · Checklist model I, vervolg](https://svanas.github.io/wgc/bron/148.txt)
+- [149 · Checklist overbelading en geconcentreerde lasten](https://svanas.github.io/wgc/bron/149.txt)
+- [151 · Resultaat loopbaarheidsonderzoek](https://svanas.github.io/wgc/bron/151.txt)
+- [152 · Onderzoek na bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/152.txt)
+- [153 · Onderzoek na bijzondere gebeurtenissen, vervolg](https://svanas.github.io/wgc/bron/153.txt)
+- [154 · Checklist aangesproken DET](https://svanas.github.io/wgc/bron/154.txt)

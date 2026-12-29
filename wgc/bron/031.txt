@@ -1,0 +1,22 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 31 · Leischeen, slijtplaat en draagveerhand
+
+[Pagina 31 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/031.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 4. ONDERSTEL / DRAAISTELFRAME / -RAAM  4.4 | | | | |
+| Scheen / Leischeen 4.4.1 | 4.4.1.1 | Scheen / leischeen ontbreekt bij wagen met draaistellen: - één scheen / leischeen per wielstel ontbreekt; | Model K | 3 |
+|  | 4.4.1.2 | - meer dan één scheen / leischeen per wielstel ontbreekt. | Uitzetten | 4 |
+|  | 4.4.1.3 | bij wagens zonder draaistellen: - één scheen ontbreekt. | Uitzetten | 5 |
+| Mangaanslijtplaat bij Y-draaistellen 4.4.2 | 4.4.2 | Mangaanslijtplaat is verschoven of ontbreekt. | Uitzetten | 4 |
+|  | | | | |
+| 4. ONDERSTEL / DRAAISTELFRAME / -RAAM  4.5 | | | | |
+| Draagveerhand (bij wagens op vaste assen) 4.5 | 4.5.1 | Draagveerhand los, gescheurd, gebroken of vervormd: - speling tussen draagveerhand en stelbalk / langsligger; - de helft of meer van de bevestigingsdelen ontbreekt of gebroken. | Uitzetten | 5 |
+
+
+## Samenhang en aangrenzende pagina’s
+
+- [30 · Asbalans, asplaat en verbindingsstuk](https://svanas.github.io/wgc/bron/030.txt)
+- [32 · Draaistel, aardverbinding en draaistelframe](https://svanas.github.io/wgc/bron/032.txt)

@@ -1,0 +1,64 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 97 · Gasketelwagens, maatregelen
+
+[Pagina 97 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/097.webp)
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+- losse delen vastzetten of verwijderen;
+- beplakken met model K.
+
+Personeel van afzender/verlader
+
+- de wagen niet beladen.
+
+Criteria/Norm
+
+3. De ketelwand is vrij van ladingresten (gemorst product).
+
+Wees bij vermeende lekkages altijd bedacht dat het mogelijk ook om condenswater kan gaan. Het laden van vloeibaar gemaakte gassen kan namelijk vanuit gekoelde installaties plaatsvinden. Raadpleeg bij twijfel altijd de verlader.
+
+Lekkages zijn te herkennen aan: geur en lokale ijsvorming / werveling.
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+Bij aantreffen in een trein-of rangeerdeel:
+
+- melden volgens de plaatselijke procedure.
+
+Bij het uithalen van de ketelwagen bij de afzender/verlader:
+
+- de wagen weigeren en contact opnemen met de afzender/verlader.
+4. Oranje band is rondom en zonder onderbreking aanwezig en duidelijk zichtbaar.
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+Bij aantreffen in de trein- of rangeerdeel:
+
+- wagen uitzetten
+
+Bij het uithalen van de ketelwagen bij de afzender/verlader:
+
+- de wagen weigeren en contact opnemen met de afzender/verlader.
+
+Personeel van de verlader/afzender:
+
+- wagen mag niet beladen worden
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [52 · Ketelwagens, uitrustingsdelen en afsluiters onder](https://svanas.github.io/wgc/bron/052.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [69 · Vul- en losinrichting van laadeenheid onder](https://svanas.github.io/wgc/bron/069.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [96 · Gasketelwagens, reservoir](https://svanas.github.io/wgc/bron/096.txt)
+- [98 · Vloeistofketelwagens](https://svanas.github.io/wgc/bron/098.txt)

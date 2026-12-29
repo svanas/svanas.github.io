@@ -1,0 +1,46 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 138 · Bijlage 4 · Losse onderdelen
+
+[Pagina 138 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/138.webp)
+
+| Volgnr. | Benaming los onderdeel |
+| --- | --- |
+| 1 | Steekrong |
+| 2 | Afneembaar zijschot van platte wagen |
+| 3 | Afneembaar kopschot van platte wagen |
+| 4 | Afneembaar zijwandschot |
+| 5 | Afneembare tussenstijl voor het stouwen van de lading |
+| 6 | Rongketting |
+| 7 | Handwiel voor wagens voor het vervoer van voertuigen |
+| 8 | Verstelinrichting |
+| 9 | Draaischamel (met rongen) |
+| 10 | Afneembare laadbalk |
+| 11 t/m 23 | Voorbehouden |
+| 24 | Koppelstang (trekbaar) |
+| 25 | Voorbehouden |
+| 26 | IJsbak |
+| 27 | IJsbakwand |
+| 28 | IJsbakraam |
+| 29 | Schraag of stang met vleeshaken |
+| 30 | Losse vloerdrager van kuilwagens |
+| 31 | Losse draagbalk |
+| 32 | Steunbalk |
+| 33 | Los vloerpaneel |
+| 34 | Voorbehouden |
+| 35 | Keg |
+| 36 | Remstang met of zonder blokken |
+| 37 | Spanriem |
+| 38 | Balk voor verplaatsbare laadbrug |
+| 39 | Voorbehouden |
+| 40 | Halve verwarmingskoppeling als reserve |
+| 41 | Brandblusser |
+| 42 | Voor het vervoer van voertuigen |
+| 43 | Overrijdplaat |
+| 44 t/m 46 | Voorbehouden |
+| 47 | Metalen draaggestellen voor rollen plaatstaal |
+| 48 | Afdekbord voor opschriften |
+| 49 | Laadgestel voor speciale goederen |
+
+## Samenhang en aangrenzende pagina’s
+
+- [137 · Breedtevermindering buiten eindassen of spillen](https://svanas.github.io/wgc/bron/137.txt)
+- [139 · Bijlage 5 · Asdrukken en tonmetergewichten](https://svanas.github.io/wgc/bron/139.txt)

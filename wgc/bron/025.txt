@@ -1,0 +1,20 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 25 · Remblok en wielband
+
+[Pagina 25 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/025.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 3. REMWERK    3.2 | | | | |
+| Remblok 3.2 | 3.2.3 | Zijdelings uitstekend remblok (kraagvorming) Toelichting Een remblok geldt als overkraagd, wanneer de buitenzijde van het remblok op één lijn staat met de buitenzijde van de wielband. | Model K + R1 (Rem afsluiten). | 4 |
+
+
+## Samenhang en aangrenzende pagina’s
+
+- [23 · Mechanisch remwerk](https://svanas.github.io/wgc/bron/023.txt)
+- [24 · Gietijzeren en kunststof remblokken](https://svanas.github.io/wgc/bron/024.txt)
+- [26 · Schijfrem en remvoeringen](https://svanas.github.io/wgc/bron/026.txt)
+- [27 · Pneumatisch remwerk en remkoppeling](https://svanas.github.io/wgc/bron/027.txt)
+- [28 · Vonkenschot, handrem en automatische remproef](https://svanas.github.io/wgc/bron/028.txt)
+- [156 · Bijlage 11 · Remvensters en slijtage-indicatoren](https://svanas.github.io/wgc/bron/156.txt)

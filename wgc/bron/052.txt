@@ -1,0 +1,35 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 52 · Ketelwagens, uitrustingsdelen en afsluiters onder
+
+[Pagina 52 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/052.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 6. KETELWAGENS    6.5 | | | | |
+| Uitrustingsdelen van reser- | 6.5.3.1 | Uitrustingsdelen zoals tankbekleding, zonnedak, isolatie zijn beschadigd. | Model K | 4 |
+| voirwagens 6.5.3 | 6.5.3.2 | Uitrustingsdelen zoals tankbekleding, zonnedak, isolatie zijn los. | Uitzetten | 5 |
+|  | 6.5.4 | Blijft vrij |  |  |
+| Armaturen, vul- en losinrichtingen (onderzijde) | 6.5.5.1 | Ladinglekkage. | Verhelpen, indien niet mogelijk, uitzetten | 5 |
+| 6.5.5 | 6.5.5.2 | Blijft vrij |  |  |
+|  | 6.5.5.3 | Ventiel of lospijp beschadigd. Afsluitkap moet dicht en afgesloten zijn en mag niet ontbreken (geldt niet voor herkenbare gasleidingen). | Uitzetten | 4 |
+|  | 6.5.5.4 | RID-goederen 11): schroefdop ontbreekt of hangt aan ketting. | Verhelpen, indien niet mogelijk, Uitzetten | 4 |
+|  | 6.5.5.5 | Niet RID-goederen: schroefdop ontbreekt of hangt aan ketting. | Verhelpen. Niet mogelijk Model M | 3 |
+|  | 6.5.5.6 | Blindflens ontbreekt. | Uitzetten | 4 |
+|  | 6.5.5.7 | Bevestigingsbouten blindflens: - RID goederen 11), een of meerdere bevestigingsbouten ontbreken of zijn los. | Uitzetten | 4 |
+|  | 6.5.5.8 | - Niet RID goederen: een bevestigingsbout ontbreekt of is los. | Verhelpen. Niet mogelijk Model K | 3 |
+|  | 6.5.5.9 | Bevestigingsbouten blindflens: - Niet RID lading: meerdere bevestigingsbouten ontbreken of zitten los. | Verhelpen, Indien niet mogelijk, uitzetten | 4 |
+
+11) Let op: Zie gevaarsetiketten.
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [69 · Vul- en losinrichting van laadeenheid onder](https://svanas.github.io/wgc/bron/069.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [95 · Ketelbeproevingstermijn](https://svanas.github.io/wgc/bron/095.txt)
+- [126 · RID-kenmerking per eenheid](https://svanas.github.io/wgc/bron/126.txt)

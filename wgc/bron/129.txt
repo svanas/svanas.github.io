@@ -1,0 +1,38 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 129 · Bijlage 2 · Buiten profiel berekenen
+
+[Pagina 129 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/129.webp)
+
+Bijlage 2 Buiten Profiel berekenen
+
+Buiten profiel meten doet u wanneer u twijfelt of een lading of onderdeel van het spoorvoertuig uitsteekt. U kunt dit doen door de onderstaande stappenmethode toe te passen.
+
+Hulpmiddelen
+
+U kunt hiervoor een rolmaat en een schietlood gebruiken!
+
+Buiten profiel berekenen (6 stappen) in mm
+
+- Stap 1 kies het laadprofiel van de route
+- Stap 2 bepaal de totale hoogte (wagen + lading)
+- Stap 3 bepaal wat de halve breedte is op deze hoogte (recht spoor)
+- Stap 4 pas breedtevermindering toe volgens tabel 2.1 of 2.3. (bogen)
+- Stap 5 wat is de toegestane halve breedte na breedtevermindering
+- Stap 6 bekijk de uitkomst van het laadprofiel en vergelijk dit met de daadwerkelijke halve breedte van de lading
+
+Toelichting: uitkomst van stap 5 is stap 3 min stap 4
+
+## Praktijkfoto’s voor herkenning
+
+[Wagenbak, deuren, vloer en treden](https://svanas.github.io/wgc/fotoanalyse/wagenbak.txt) · [Lading, overhang en profiel](https://svanas.github.io/wgc/fotoanalyse/lading.txt) · [Containers, hoekbeslag en opzetpennen](https://svanas.github.io/wgc/fotoanalyse/containers.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [128 · Bijlage 1 · Stroomschema veiligheidsstoringen](https://svanas.github.io/wgc/bron/128.txt)
+- [130 · Bijlage 3 · Profiel 1.4](https://svanas.github.io/wgc/bron/130.txt)
+- [131 · Profiel 1.4, tabel](https://svanas.github.io/wgc/bron/131.txt)
+- [132 · Profiel GA](https://svanas.github.io/wgc/bron/132.txt)
+- [133 · Profiel GA, tabel](https://svanas.github.io/wgc/bron/133.txt)
+- [134 · Laadprofiel België](https://svanas.github.io/wgc/bron/134.txt)
+- [135 · Laadprofiel België, tabel](https://svanas.github.io/wgc/bron/135.txt)
+- [136 · Breedtevermindering binnen eindassen of spillen](https://svanas.github.io/wgc/bron/136.txt)
+- [137 · Breedtevermindering buiten eindassen of spillen](https://svanas.github.io/wgc/bron/137.txt)

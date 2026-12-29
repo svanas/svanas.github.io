@@ -1,0 +1,22 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 46 · Diverse onderdelen en binneninrichting
+
+[Pagina 46 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/046.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 6. WAGENBAK    6.1 | | | | |
+| 6.1.7 Diverse onderdelen | 6.1.7.6 | Ontbreken van: - opschriftplaten; - klapborden; - plakkast. | Voorlopige beplakking + Model K. Indien niet mogelijk, uitzetten | 3 |
+|  | 6.1.7.7 | Losse wagendelen ontbreken, zijn niet compleet. | Model M | 3 |
+|  | 6.1.7.8 | Losse wagendelen zijn niet geborgd. | Borgen | 4 |
+|  | 6.1.7.9 | Sluitseinhouder of kabelogen niet aanwezig of niet bruikbaar. | Model M | 3 |
+| Binnen inrichting 6.1.8 10) | 6.1.8.1 | Defecte binneninrichting: - vastzetarm; - geleidestang; - laadkuilen; - ringen, haken, ogen; - scheidingswanden. | Gedeelde cel 6.1.8.1 en 6.1.8.2, zie p. 46. Voorlopig herstellen, eventueel tijdelijk borgen + Model M. Wanneer herstelling niet mogelijk is, Uitzetten | 3 |
+|  | 6.1.8.2 | Neerbindvoorzieningen (zie ook code 6.6.7), autotransportwagen, wielkeg (zie ook code 6.6.5.2) | Gedeelde cel 6.1.8.1 en 6.1.8.2, zie p. 46. Voorlopig herstellen, eventueel tijdelijk borgen + Model M. Wanneer herstelling niet mogelijk is, Uitzetten | 5 |
+
+10) Defecte binnenuitrusting - Vastgesteld door middel van speciaal onderzoek
+
+## Samenhang en aangrenzende pagina’s
+
+- [45 · Opstaptreden, handgrepen en bordessen](https://svanas.github.io/wgc/bron/045.txt)
+- [47 · Gesloten wagens, ventilatie en dak](https://svanas.github.io/wgc/bron/047.txt)

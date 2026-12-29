@@ -1,0 +1,34 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 143 · Model I en loopbaarheidsverklaring
+
+[Pagina 143 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/143.webp)
+
+Punt 1.2 Aan het opmaken van model I (loopbaarheidsverklaring) gaat altijd een loopbaarheidsonderzoek vooraf. Wanneer de revisietermijn met minder of gelijk aan 6 maanden is overschreden, geldt altijd een technische controle conform punt 2 van het AVV, Bijlage 9 om de wagen loopbaar te verklaren.
+
+Worden er geen schades / gebreken vastgesteld, die een verder vervoer van de lege wagen zonder snelheidsbeperking in de weg staan, dan moet de wagen voorzien zijn van model K en model I. Zodanig onbeperkte loopbare wagens moeten als defecte, beplakte wagens behandeld worden en kunnen in normale treinen worden vervoerd.
+
+Aanwijzingen met betrekking tot de procedure
+
+Bepalend is de eerste keer dat de wagen door bevoegd personeel (Wagencontroleur) wordt gecontroleerd, hoe deze naar de actuele stand van het verloop van de REV volgens de grafiek uitgevoerd worden en blijft tot de aankomst van de wagen bij eigenaar-SO, resp. in de werkplaats waarin de REV wordt uitgevoerd, geldig. Wagencontroleurs handelen hierbij op hun praktijkervaring.
+
+Punt 1.3 Wagen uit de trein zetten wanneer er schade of gebreken worden vastgesteld die leiden tot een snelheidsbeperking. Het verder vervoeren van de wagen is alleen toegestaan na reparatie of als buitengewone zending met model U.
+
+Punt 1.4 Lege en beladen wagens, waarbij de revisie > 6 maanden en ≤ 5 jaar verlopen is, moeten worden uitgezet, beladen wagens moeten bovendien gelost worden. Bij de loopbaarheidsverklaring moet een speciale checklist (Aanhangsel 9) gebruikt worden.
+
+Punt 1.5 De ontstane kosten worden bij de houder, volgens AVV, in rekening gebracht. Daarvoor moet de rekening van het schadeprotocol volgens bijlage 4 (AVV) bijgevoegd worden (bewijsmateriaal). Tot de ontstane kosten behoren de uitgave voor de invulling van de loopbaarheidsverklaring, het bouwen en aanbrengen van model I, inclusief eventuele rangeerkosten. Deze kosten moeten, in geval van verlopen revisie afgerekend worden.
+
+## Samenhang en aangrenzende pagina’s
+
+- [41 · Revisie, voetnoot 9 en bakgeraamte](https://svanas.github.io/wgc/bron/041.txt)
+- [72 · Codificering, CSC en bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/072.txt)
+- [142 · Bijlage 8 · Overschreden revisiedatum](https://svanas.github.io/wgc/bron/142.txt)
+- [144 · Overschrijding belastingsgrens](https://svanas.github.io/wgc/bron/144.txt)
+- [145 · Overbelaste wagens en thermische overbelasting](https://svanas.github.io/wgc/bron/145.txt)
+- [146 · Ontsporingsdetector](https://svanas.github.io/wgc/bron/146.txt)
+- [147 · Bijlage 9 · Checklist model I](https://svanas.github.io/wgc/bron/147.txt)
+- [148 · Checklist model I, vervolg](https://svanas.github.io/wgc/bron/148.txt)
+- [149 · Checklist overbelading en geconcentreerde lasten](https://svanas.github.io/wgc/bron/149.txt)
+- [150 · Controle vering en loopwerk](https://svanas.github.io/wgc/bron/150.txt)
+- [151 · Resultaat loopbaarheidsonderzoek](https://svanas.github.io/wgc/bron/151.txt)
+- [152 · Onderzoek na bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/152.txt)
+- [153 · Onderzoek na bijzondere gebeurtenissen, vervolg](https://svanas.github.io/wgc/bron/153.txt)
+- [154 · Checklist aangesproken DET](https://svanas.github.io/wgc/bron/154.txt)

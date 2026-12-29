@@ -1,0 +1,29 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 17 · Aspot, vetverlies en hotbox
+
+[Pagina 17 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/017.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 1. LOOPWERK    1.8 | | | | |
+| Aspot / draagpot 1.8 | 1.8.1.1 | Aspot of draagpot niet dicht. Beschadigingen waardoor water of stof kan binnendringen. - lagerhuis gescheurd of gebroken; - ontbreken van de beschermdop (het ontbreken van de beschermdop van de centreerboring is toegestaan). - uitgezonderd aspotten zonder deksel. afdichting beschermdop aspot / draagpot met aspot / draagpot met afsluitdop met afdichting centerpunt met beschermdop | Uitzetten | 4 |
+|  | 1.8.1.2 | Smeermiddel • Vet – oliespatten op de wielschijf Niet toegestaan | Uitzetten | 4 |
+|  | 1.8.1.3 | Vet – oliespatten op lagerhuis in de buurt van de aspotdeksel. | Model K | 4 |
+|  | 1.8.1.4 | Aspotdeksel (Asgenerator) mechanisch beschadigd: zie ook de codes 1.8.1.1, 1.8.1.2 en 1.8.1.3 | Model M | 3 |
+|  | 1.8.2 | Aspotvleugels / flenzen die het wielstel niet meer kunnen leiden. • Gebroken aspotvleugel / flens; • Abnormale stand van de aspot. | Uitzetten | 5 |
+|  | 1.8.3.1 | Warmloper: - zo warm dat de aspot / draagpot niet meer met de rug van de hand kan worden aangeraakt. • Sporen van roest. | Uitzetten | 5 |
+|  | 1.8.3.2 | Bevestiging van een hete aspot door een SO tijdens het transport. Zie voetnoot 4). | Uitzetten | 5 |
+
+4) Hete aspot, vastgesteld door een meetinrichting (Hotbox) – vastgesteld buiten de technische controle of bijzondere controle.
+
+## Praktijkfoto’s voor herkenning
+
+[Aspot, lager en astap](https://svanas.github.io/wgc/fotoanalyse/aspot.txt) · [Draaistel, asbalans en vering](https://svanas.github.io/wgc/fotoanalyse/draaistel.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [16 · Afstand E en onronde wielen](https://svanas.github.io/wgc/bron/016.txt)
+- [18 · Mangaanplaat en bladveer](https://svanas.github.io/wgc/bron/018.txt)
+- [32 · Draaistel, aardverbinding en draaistelframe](https://svanas.github.io/wgc/bron/032.txt)
+- [117 · Aardverbinding tussen onderstel en draaistel](https://svanas.github.io/wgc/bron/117.txt)

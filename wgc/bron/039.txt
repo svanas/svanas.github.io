@@ -1,0 +1,20 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 39 · Automatische koppeling
+
+[Pagina 39 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/039.webp)
+
+Lees ook de bovenliggende omschrijving, de vervolgpagina en de voetnoten. Een lege cel geeft geen zelfstandige uitkomst. [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt) · [8 · Opmerkingen over de foutcatalogus en uitzetten](https://svanas.github.io/wgc/bron/008.txt)
+
+| Onderdeel | Code | Gebrek, criteria, aanwijzingen | Maatregel | Foutklasse |
+| ---|---|---|---|--- |
+| 5. STOOT- EN TREKWERK   5.10 | | | | |
+| Automatische koppeling 5.10 | 5.10.1 | De functie van de automatische koppeling is defect (geconstateerd tijdens het koppelen en gemeld) 8) | Verhelpen, indien niet mogelijk, Uitzetten | 4 |
+|  | 5.10.2 | Koppelingkop is beschadigd | Model M | 3 |
+|  | 5.10.3 | Ontkoppelingsmechanisme is beschadigd | Model M | 3 |
+|  | 5.10.4 | Geleidehoorn is beschadigd | Model M | 3 |
+
+8) Functie van de automatische koppeling - Vaststelling door middel van speciaal onderzoek
+
+## Samenhang en aangrenzende pagina’s
+
+- [38 · Trekwerk en schokdemper](https://svanas.github.io/wgc/bron/038.txt)
+- [40 · Opschriften en toelating](https://svanas.github.io/wgc/bron/040.txt)

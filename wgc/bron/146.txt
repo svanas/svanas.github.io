@@ -1,0 +1,38 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 146 · Ontsporingsdetector
+
+[Pagina 146 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/146.webp)
+
+5. Met ontsporingdetector
+- Wagen met aangesproken ontsporingdetector: Wanneer een wagen met een aangesproken detector wordt ontdekt, moet de wagen (alle assen) met behulp van de checklijst uit het AVV, Aanhangsel 9 gecontroleerd worden. Wanneer de oorzaak niet kan worden vastgesteld, het rode kapje van de ontsporingdetector in de normale stand drukken.
+- Luchtverlies bij ontsporingdetector door middel van de gele afsluitkraan uitschakelen en bij de volgende mogelijkheid vervangen.
+- Greep van de gele hendel horizontaal: uitgeschakeld.
+- Greep van de gele hendel verticaal: ingeschakeld.
+
+Uitgeschakeld Ingeschakeld
+
+Terug stellen
+
+De DET (ontsporingdetector) stelt zich na volledige ontluchting van de treinleiding automatisch terug, daarna kan de treinleiding worden gevuld. Blijft de aanwijzer uit staan, dient deze met de hand te worden teruggedrukt nadat de treinleiding volledig is ontlucht.
+
+De aanwijzer kan na controle van de wagen met de hand terug gedrukt worden.
+
+## Praktijkfoto’s voor herkenning
+
+[Ontsporingsdetector en bijzondere gebeurtenissen](https://svanas.github.io/wgc/fotoanalyse/detector.txt)
+
+## Samenhang en aangrenzende pagina’s
+
+- [41 · Revisie, voetnoot 9 en bakgeraamte](https://svanas.github.io/wgc/bron/041.txt)
+- [72 · Codificering, CSC en bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/072.txt)
+- [142 · Bijlage 8 · Overschreden revisiedatum](https://svanas.github.io/wgc/bron/142.txt)
+- [143 · Model I en loopbaarheidsverklaring](https://svanas.github.io/wgc/bron/143.txt)
+- [144 · Overschrijding belastingsgrens](https://svanas.github.io/wgc/bron/144.txt)
+- [145 · Overbelaste wagens en thermische overbelasting](https://svanas.github.io/wgc/bron/145.txt)
+- [147 · Bijlage 9 · Checklist model I](https://svanas.github.io/wgc/bron/147.txt)
+- [148 · Checklist model I, vervolg](https://svanas.github.io/wgc/bron/148.txt)
+- [149 · Checklist overbelading en geconcentreerde lasten](https://svanas.github.io/wgc/bron/149.txt)
+- [150 · Controle vering en loopwerk](https://svanas.github.io/wgc/bron/150.txt)
+- [151 · Resultaat loopbaarheidsonderzoek](https://svanas.github.io/wgc/bron/151.txt)
+- [152 · Onderzoek na bijzondere gebeurtenissen](https://svanas.github.io/wgc/bron/152.txt)
+- [153 · Onderzoek na bijzondere gebeurtenissen, vervolg](https://svanas.github.io/wgc/bron/153.txt)
+- [154 · Checklist aangesproken DET](https://svanas.github.io/wgc/bron/154.txt)

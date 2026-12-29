@@ -1,0 +1,36 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 102 · Schroefdop en blindflens
+
+[Pagina 102 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/102.webp)
+
+Criteria/Norm
+
+2. Schroefdop of blindflens is aangebracht
+
+Let op! Deze dient recht en met de juiste kracht vastgezet te zijn en de goede staat van de pakking dient gecontroleerd te zijn. (voor zover mogelijk) De schroefdop die niet gebruikt is dient ook visueel gecontroleerd te worden om te zien of deze goed is gesloten en niet beschadigd is. Een blindflens dient voorzien te zijn van alle bouten en vastgezet te zijn.
+
+Voor beide afdichtingen geldt: er is geen zichtbare, riekende of hoorbare lekkage.
+
+Maatregelen bij afwijken van de norm
+
+Personeel met bevoegdheid Wagencontroleur
+
+Bij aantreffen in een trein-of rangeerdeel:
+
+- De schroefdop plaatsen, rekening houdend met de gevaarsetiketten!
+
+Bij het uithalen van de ketelwagen bij de afzender/verlader:
+
+- de wagen weigeren en contact opnemen met de afzender/verlader.
+
+## Samenhang en aangrenzende pagina’s
+
+- [51 · Ketelwagens, reservoir en tankrevisie](https://svanas.github.io/wgc/bron/051.txt)
+- [52 · Ketelwagens, uitrustingsdelen en afsluiters onder](https://svanas.github.io/wgc/bron/052.txt)
+- [53 · Ketelwagens, armaturen en vul- en losinrichtingen](https://svanas.github.io/wgc/bron/053.txt)
+- [68 · Reservoir van laadeenheid, bevestiging en lekkage](https://svanas.github.io/wgc/bron/068.txt)
+- [69 · Vul- en losinrichting van laadeenheid onder](https://svanas.github.io/wgc/bron/069.txt)
+- [70 · Vul- en losinrichting van laadeenheid onder en boven](https://svanas.github.io/wgc/bron/070.txt)
+- [83 · Meldingsprocedure bij onregelmatigheden](https://svanas.github.io/wgc/bron/083.txt)
+- [86 · Beplakken van ketelwagens](https://svanas.github.io/wgc/bron/086.txt)
+- [101 · Zijafsluiters](https://svanas.github.io/wgc/bron/101.txt)
+- [103 · Blindflens](https://svanas.github.io/wgc/bron/103.txt)

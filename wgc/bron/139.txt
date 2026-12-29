@@ -1,0 +1,24 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 139 · Bijlage 5 · Asdrukken en tonmetergewichten
+
+[Pagina 139 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/139.webp)
+
+**Asdruk**
+
+- A = 16 ton
+- B = 18 ton
+- C = 20 ton
+- D = 22,5 ton
+- E = 25 ton
+
+**Tonmetergewicht**
+
+- 1 = 5 ton per meter
+- 2 = 6,4 ton per meter
+- 3 = 7,2 ton per meter
+- 4 = 8 ton per meter
+- 5 = 8,8 ton per meter
+
+## Samenhang en aangrenzende pagina’s
+
+- [138 · Bijlage 4 · Losse onderdelen](https://svanas.github.io/wgc/bron/138.txt)
+- [140 · Bijlage 6 · Formules en berekeningen](https://svanas.github.io/wgc/bron/140.txt)

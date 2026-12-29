@@ -1,0 +1,61 @@
+# Lading, overhang en profiel
+
+[Fotoanalyse](https://svanas.github.io/wgc/fotoanalyse/SKILL.txt) · [Antwoordmodel](https://svanas.github.io/wgc/SKILL.txt)
+
+Gebruik de foto's uit het Lesboek Wagencontroleur alleen voor visuele herkenning. Beoordeel een gemeld gebrek uitsluitend volgens het Zakboekje Wagencontroleur & RID/VSG. De nummers bij de beelden verwijzen naar pagina’s, niet naar foutcodes. Een voorbeeld van een onderdeel zegt niets over de toelaatbaarheid ervan.
+
+Bepaal welk deel uitsteekt. Gebruik voor maatvoering alleen vastgestelde maten, het juiste profiel en de bijbehorende tabellen.
+
+## Spoorvoertuig binnen profiel in het voorbeeld
+
+[Herkenningsbeeld · Lesboek p. 136](https://svanas.github.io/wgc/fotoanalyse/beelden/136-0.jpg)
+
+Zakboekje voor de beoordeling — [p. 61](https://svanas.github.io/wgc/bron/061.txt) · [p. 129](https://svanas.github.io/wgc/bron/129.txt)
+
+## Uitstekend deel buiten profiel in het voorbeeld
+
+[Afwijking in het lesboek · Lesboek p. 136](https://svanas.github.io/wgc/fotoanalyse/beelden/136-1.jpg)
+
+Zakboekje voor de beoordeling — [p. 61](https://svanas.github.io/wgc/bron/061.txt) · [p. 129](https://svanas.github.io/wgc/bron/129.txt)
+
+## Lange ligger op een draagwagen
+
+[Herkenningsbeeld · Lesboek p. 149](https://svanas.github.io/wgc/fotoanalyse/beelden/149-0.jpg)
+
+Zakboekje voor de beoordeling — [p. 61](https://svanas.github.io/wgc/bron/061.txt) · [p. 79](https://svanas.github.io/wgc/bron/079.txt) · [p. 129](https://svanas.github.io/wgc/bron/129.txt)
+
+## Wegvoertuig op een platte wagen
+
+[Herkenningsbeeld · Lesboek p. 150](https://svanas.github.io/wgc/fotoanalyse/beelden/150-0.jpg)
+
+Zakboekje voor de beoordeling — [p. 66](https://svanas.github.io/wgc/bron/066.txt) · [p. 129](https://svanas.github.io/wgc/bron/129.txt)
+
+## Uitstekende lading bij de bovenrand van een open wagen
+
+[Herkenningsbeeld · Lesboek p. 150](https://svanas.github.io/wgc/fotoanalyse/beelden/150-1.jpg)
+
+Zakboekje voor de beoordeling — [p. 61](https://svanas.github.io/wgc/bron/061.txt) · [p. 62](https://svanas.github.io/wgc/bron/062.txt) · [p. 129](https://svanas.github.io/wgc/bron/129.txt)
+
+## Uiteinden van laadeenheden op draagwagens
+
+[Herkenningsbeeld · Lesboek p. 152](https://svanas.github.io/wgc/fotoanalyse/beelden/152-0.jpg)
+
+Zakboekje voor de beoordeling — [p. 66](https://svanas.github.io/wgc/bron/066.txt) · [p. 71](https://svanas.github.io/wgc/bron/071.txt) · [p. 80](https://svanas.github.io/wgc/bron/080.txt)
+
+## Tankcontainer in vooraanzicht
+
+[Herkenningsbeeld · Lesboek p. 152](https://svanas.github.io/wgc/fotoanalyse/beelden/152-1.jpg)
+
+Zakboekje voor de beoordeling — [p. 68](https://svanas.github.io/wgc/bron/068.txt) · [p. 69](https://svanas.github.io/wgc/bron/069.txt) · [p. 70](https://svanas.github.io/wgc/bron/070.txt)
+
+## Containerdeuren en opschriften
+
+[Herkenningsbeeld · Lesboek p. 152](https://svanas.github.io/wgc/fotoanalyse/beelden/152-2.jpg)
+
+Zakboekje voor de beoordeling — [p. 66](https://svanas.github.io/wgc/bron/066.txt) · [p. 72](https://svanas.github.io/wgc/bron/072.txt) · [p. 80](https://svanas.github.io/wgc/bron/080.txt)
+
+## Schutwagen bij overstekende lading
+
+[Herkenningsbeeld · Lesboek p. 154](https://svanas.github.io/wgc/fotoanalyse/beelden/154-3.jpg)
+
+Zakboekje voor de beoordeling — [p. 62](https://svanas.github.io/wgc/bron/062.txt) · [p. 75](https://svanas.github.io/wgc/bron/075.txt) · [p. 79](https://svanas.github.io/wgc/bron/079.txt)

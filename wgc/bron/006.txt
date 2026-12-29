@@ -1,0 +1,16 @@
+# Zakboekje Wagencontroleur & RID/VSG · p. 6 · Definitie foutklasse
+
+[Pagina 6 in oorspronkelijke opmaak](https://svanas.github.io/wgc/bron/006.webp)
+
+| Foutklasse | Definitie |
+| --- | --- |
+| 1 | Onbeduidende onregelmatigheden die geen invloed hebben op de loopbaarheid van een wagon of op de bedrijfszekerheid (Niet opgenomen) |
+| 2 | Onregelmatigheden die een klein effect hebben op de loopbaarheid van een wagen (Niet opgenomen) |
+| 3 | Kleine onregelmatigheden Onregelmatigheden die een aanzienlijk effect hebben op de conditie van een wagen om ermee te rijden en onregelmatigheden die van invloed zijn op de operationele inzet. (ontbrekende of verkeerde opschriften) |
+| 4 | Grote onregelmatigheden Onregelmatigheden die een wagen ongeschikt maken om te rijden of die de exploitatie in gevaar brengen en onregelmatigheden die tot verwondingen kunnen leiden (treinpersoneel). |
+| 5 | Kritische onregelmatigheden Onregelmatigheden met ernstige gevolgen voor de bedrijfsveiligheid en onregelmatigheden die een onmiddellijk risico voor het vervoer inhouden |
+
+## Samenhang en aangrenzende pagina’s
+
+- [5 · Inleiding en kleur van de codekolom](https://svanas.github.io/wgc/bron/005.txt)
+- [7 · Voorbeelden van foutklassen en beplakking](https://svanas.github.io/wgc/bron/007.txt)
